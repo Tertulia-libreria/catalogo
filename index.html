@@ -574,6 +574,630 @@ footer {
 
 <!-- ANUNCIO FLOTANTE -->
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo - Anuncio Navidad</title>
+<!-- Solo para probar la demo (NO lo pegues en tu página): le da altura para poder hacer scroll -->
+<style>body{margin:0;background:#f4f7ff;min-height:250vh;}</style>
+</head>
+<body>
+
+<!-- ══════════════ INICIO ANUNCIO NAVIDAD 🎄 ══════════════
+     Copia desde aquí hasta "FIN ANUNCIO NAVIDAD" y pégalo
+     justo antes de </body>.
+     Quita el bloque de temporada anterior (Halloween / Día de Muertos).
+═══════════════════════════════════════════════════════════ -->
+
+<!-- ---------- PIÑATA (solo la primera vez) ---------- -->
+<div id="nvOverlay">
+  <div id="nvContenido">
+    <div id="nvTextoChico">toca la piñata para festejar la Navidad 🎄</div>
+    <div id="nvTitulo">¡ROMPE LA PIÑATA!</div>
+    <button id="nvPinata" type="button" aria-label="Romper la piñata">
+      <svg viewBox="0 0 220 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="nvOro" cx="40%" cy="35%" r="75%">
+            <stop offset="0%" stop-color="#fff2a8"/>
+            <stop offset="60%" stop-color="#ffc414"/>
+            <stop offset="100%" stop-color="#e08a00"/>
+          </radialGradient>
+        </defs>
+        <line x1="110" y1="0" x2="110" y2="42" stroke="#8b5a2b" stroke-width="3" stroke-linecap="round"/>
+        <polygon points="96.5,112.6 110.0,42.0 123.5,112.6" fill="#e63946" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="102.6" y1="80.8" x2="117.4" y2="80.8" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="105.7" y1="64.6" x2="114.3" y2="64.6" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="110.0" cy="42.0" r="6" fill="#fff6c9" stroke="#e63946" stroke-width="2"/>
+        <polygon points="127.7,114.6 191.3,81.2 144.5,135.7" fill="#1fa45a" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="156.3" y1="99.6" x2="165.6" y2="111.2" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="171.0" y1="91.9" x2="176.3" y2="98.6" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="191.3" cy="81.2" r="6" fill="#fff6c9" stroke="#1fa45a" stroke-width="2"/>
+        <polygon points="145.5,140.3 211.4,169.1 139.5,166.6" fill="#ffc414" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="175.2" y1="153.3" x2="171.9" y2="167.7" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="190.3" y1="159.9" x2="188.4" y2="168.3" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="211.4" cy="169.1" r="6" fill="#fff6c9" stroke="#ffc414" stroke-width="2"/>
+        <polygon points="136.6,170.2 155.1,239.7 112.3,181.9" fill="#2b7de9" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="145.0" y1="201.5" x2="131.6" y2="207.9" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="149.2" y1="217.5" x2="141.4" y2="221.2" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="155.1" cy="239.7" r="6" fill="#fff6c9" stroke="#2b7de9" stroke-width="2"/>
+        <polygon points="107.7,181.9 64.9,239.7 83.4,170.2" fill="#ff8a00" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="88.4" y1="207.9" x2="75.0" y2="201.5" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="78.6" y1="221.2" x2="70.8" y2="217.5" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="64.9" cy="239.7" r="6" fill="#fff6c9" stroke="#ff8a00" stroke-width="2"/>
+        <polygon points="80.5,166.6 8.6,169.1 74.5,140.3" fill="#e0409b" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="48.1" y1="167.7" x2="44.8" y2="153.3" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="31.6" y1="168.3" x2="29.7" y2="159.9" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="8.6" cy="169.1" r="6" fill="#fff6c9" stroke="#e0409b" stroke-width="2"/>
+        <polygon points="75.5,135.7 28.7,81.2 92.3,114.6" fill="#7b3fe4" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="54.4" y1="111.2" x2="63.7" y2="99.6" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="43.7" y1="98.6" x2="49.0" y2="91.9" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="28.7" cy="81.2" r="6" fill="#fff6c9" stroke="#7b3fe4" stroke-width="2"/>
+        <circle cx="110" cy="146" r="40" fill="url(#nvOro)" stroke="#ffffff" stroke-opacity=".7" stroke-width="2"/>
+        <circle cx="110" cy="146" r="29" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 4"/>
+        <ellipse cx="98" cy="132" rx="9" ry="5" fill="#ffffff" fill-opacity=".55" transform="rotate(-30 98 132)"/>
+      </svg>
+    </button>
+  </div>
+  <div id="nvLluviaFiesta"></div>
+</div>
+
+<!-- ---------- AMBIENTE NAVIDEÑO (permanente) ---------- -->
+<div id="nvFondo">
+  <div id="nvEstrellas"></div>
+  <div id="nvLluvia"></div>
+  <div id="nvPila"></div>
+  <div id="nvLuces"></div>
+</div>
+
+<!-- Letrero con cuenta regresiva (arriba a la izquierda; se queda en la parte alta de la página, no te sigue al hacer scroll) -->
+<div id="nvContador"><span id="nvContadorTxt"></span></div>
+
+<style>
+/* ===== PIÑATA ===== */
+#nvOverlay{
+  position:fixed; inset:0; z-index:99999;
+  background:radial-gradient(ellipse at 50% 40%, rgba(25,40,90,.88), rgba(6,10,28,.94));
+  display:flex; align-items:center; justify-content:center; overflow:hidden;
+  transition:background .3s ease, opacity .8s ease, visibility .8s ease;
+}
+#nvOverlay.oculto{ opacity:0; visibility:hidden; pointer-events:none; }
+#nvOverlay.festejando{ background:transparent; pointer-events:none; }
+
+#nvContenido{
+  text-align:center; z-index:2;
+  display:flex; flex-direction:column; align-items:center;
+  animation:nvAparece .6s ease;
+}
+#nvContenido.rompe{ animation:nvPop .28s ease-out forwards; }
+#nvTextoChico{ color:#f3f6ff; font-size:14px; letter-spacing:1px; margin-bottom:8px; opacity:.85; padding:0 14px; }
+#nvTitulo{
+  font-family:Georgia,"Times New Roman",serif; font-size:36px; font-weight:bold; color:#fff;
+  margin:0 0 4px; padding:0 10px;
+  text-shadow:0 2px 0 #b3122a, 0 0 18px rgba(255,211,107,.6);
+}
+#nvPinata{
+  background:none; border:0; padding:0; cursor:pointer; width:210px;
+  transform-origin:50% 0; animation:nvBalanceo 2.4s ease-in-out infinite alternate;
+  -webkit-tap-highlight-color:transparent;
+}
+#nvPinata svg{ width:100%; height:auto; display:block; overflow:visible; filter:drop-shadow(0 8px 14px rgba(0,0,0,.45)); }
+@keyframes nvBalanceo{ from{ transform:rotate(-7deg); } to{ transform:rotate(7deg); } }
+@keyframes nvAparece{ from{ opacity:0; transform:scale(.85); } to{ opacity:1; transform:scale(1); } }
+@keyframes nvPop{
+  0%{ transform:scale(1); opacity:1; }
+  60%{ transform:scale(1.25); opacity:1; }
+  100%{ transform:scale(1.5); opacity:0; }
+}
+@media(max-width:480px){
+  #nvTitulo{ font-size:27px; }
+  #nvPinata{ width:165px; }
+}
+
+/* Explosión de la piñata */
+#nvLluviaFiesta{ position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.nv-conf{ position:absolute; left:0; top:0; will-change:transform,opacity; pointer-events:none; }
+.nv-papel{ width:9px; height:15px; border-radius:2px; }
+.nv-emoji{ line-height:1; }
+.nv-destello{
+  position:absolute; width:120px; height:120px; margin:-60px 0 0 -60px; border-radius:50%;
+  background:radial-gradient(circle, rgba(255,245,200,.95), rgba(255,211,107,.5) 45%, rgba(255,211,107,0) 70%);
+  pointer-events:none;
+}
+
+/* ===== AMBIENTE (nunca bloquea clics) ===== */
+#nvFondo{
+  position:fixed; inset:0; z-index:9998; pointer-events:none; overflow:hidden;
+  opacity:0; transition:opacity 1.5s ease;
+  /* escarcha azul helado en las orillas */
+  box-shadow:
+    inset 0 0 140px rgba(110,175,240,.30),
+    inset 0 0 50px rgba(190,225,255,.22);
+}
+#nvFondo.activo{ opacity:1; }
+#nvEstrellas, #nvLuces{ position:absolute; inset:0; pointer-events:none; }
+
+/* Luces navideñas */
+#nvLuces{ bottom:auto; height:34px; overflow:hidden; }
+#nvLuces svg{ position:absolute; left:0; top:0; }
+.nv-foco{
+  position:absolute; width:9px; height:13px;
+  border-radius:50% 50% 50% 50% / 40% 40% 60% 60%;
+  background:var(--c); box-shadow:0 0 8px 2px var(--c);
+  animation:nvFoco 1.8s ease-in-out infinite;
+}
+.nv-foco::before{
+  content:""; position:absolute; left:2px; top:-3px; width:5px; height:4px;
+  background:#1d4d2f; border-radius:1px;
+}
+@keyframes nvFoco{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+
+/* Estrellas y estrella fugaz */
+.nv-estrella{
+  position:absolute; color:#ffd36b; text-shadow:0 0 6px rgba(255,200,80,.9);
+  animation:nvTitila ease-in-out infinite;
+}
+@keyframes nvTitila{
+  0%,100%{ opacity:.15; transform:scale(.7); }
+  50%{ opacity:.95; transform:scale(1.15); }
+}
+.nv-fugaz{
+  position:absolute; width:90px; height:2px; border-radius:2px; opacity:0;
+  background:linear-gradient(90deg, rgba(255,200,80,0), #ffd36b 70%, #ffffff);
+  filter:drop-shadow(0 0 3px #f5a623);
+}
+
+/* Nieve */
+#nvLluvia{ position:absolute; top:0; bottom:0; left:-20vw; right:-20vw; pointer-events:none; }
+.nv-copo{
+  position:absolute; top:-12px; border-radius:50%;
+  background:radial-gradient(circle at 35% 35%, #ffffff 0%, #ffffff 40%, #d6e8ff 100%);
+  box-shadow:0 0 0 1px rgba(110,165,230,.55), 0 0 5px rgba(80,140,225,.85);
+  will-change:transform;
+  animation-name:nvCae; animation-timing-function:linear; animation-fill-mode:forwards;
+}
+@keyframes nvCae{
+  0%   { transform:translate(0,0); }
+  25%  { transform:translate(calc(var(--sway) * 1px), 25vh); }
+  50%  { transform:translate(calc(var(--sway) * -1px), 50vh); }
+  75%  { transform:translate(calc(var(--sway) * 1px), 76vh); }
+  100% { transform:translate(0, 100vh); }
+}
+/* Copos de nieve llevados por el viento */
+.nv-viento{
+  position:absolute; top:-30px; line-height:1; opacity:.9;
+  will-change:transform;
+  animation-name:nvViento; animation-timing-function:linear; animation-fill-mode:forwards;
+}
+@keyframes nvViento{
+  0%   { transform:translate(0,0) rotate(0deg); }
+  20%  { transform:translate(calc(var(--dx) * 0.18vw + var(--sway) * 1px), 14vh) rotate(70deg); }
+  40%  { transform:translate(calc(var(--dx) * 0.38vw - var(--sway) * 1px), 30vh) rotate(150deg); }
+  60%  { transform:translate(calc(var(--dx) * 0.60vw + var(--sway) * 1px), 46vh) rotate(230deg); }
+  80%  { transform:translate(calc(var(--dx) * 0.82vw - var(--sway) * 1px), 68vh) rotate(300deg); }
+  100% { transform:translate(calc(var(--dx) * 1vw), 98vh) rotate(360deg); }
+}
+
+/* Nieve acumulada abajo */
+#nvPila{
+  position:absolute; left:0; right:0; bottom:0; height:0; opacity:0;
+  background:linear-gradient(to bottom, #ffffff 0%, #e6f0fb 100%);
+  transition:height .9s linear, opacity .6s ease;
+  filter:drop-shadow(0 -2px 3px rgba(90,140,200,.45));
+}
+#nvPila::before{
+  content:""; position:absolute; left:0; right:0; top:-14px; height:15px;
+  background:radial-gradient(circle 15px at 50% 100%, #ffffff 14px, rgba(255,255,255,0) 15px) 0 0 / 30px 15px repeat-x;
+}
+
+/* Trineo de Santa */
+.nv-trineo{
+  position:absolute; left:0; display:flex; align-items:center;
+  font-size:30px; line-height:1; white-space:nowrap; will-change:transform;
+  filter:drop-shadow(0 3px 4px rgba(0,0,0,.28));
+}
+.nv-sleigh{ position:relative; }
+.nv-sleigh i{ position:absolute; left:3px; top:-10px; font-size:.62em; font-style:normal; }
+.nv-brillo{ margin-left:6px; font-size:.6em; animation:nvTitila .9s ease-in-out infinite; }
+@media(max-width:600px){ .nv-trineo{ font-size:24px; } }
+
+/* ===== LETRERO CUENTA REGRESIVA ===== */
+#nvContador{
+  position:absolute; top:36px; left:12px; z-index:9998; pointer-events:none;
+  display:none; padding:5px 12px; white-space:nowrap;
+  font:600 12px/1.2 "Segoe UI",Arial,sans-serif; color:#fff;
+  background:linear-gradient(135deg,#b3122a,#0f6b3c);
+  border:1.5px solid #ffd36b; border-radius:999px;
+  box-shadow:0 3px 10px rgba(0,0,0,.35);
+}
+/* hilitos de los que "cuelga" el letrero */
+#nvContador::before, #nvContador::after{
+  content:""; position:absolute; top:-9px; width:2px; height:9px; background:#ffd36b;
+}
+#nvContador::before{ left:16px; }
+#nvContador::after{ right:16px; }
+#nvContador.feliz{
+  font-size:17px; padding:8px 20px; letter-spacing:1px;
+  background:linear-gradient(135deg,#c8102e,#0f6b3c);
+  animation:nvLatido 2.4s ease-in-out infinite;
+}
+@keyframes nvLatido{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.05); } }
+.nv-chispa{
+  position:absolute; color:#ffd36b; text-shadow:0 0 6px #ffb703; pointer-events:none;
+  animation:nvChispa 1s ease-out forwards;
+}
+@keyframes nvChispa{
+  0%  { opacity:0; transform:translate(-50%,-50%) scale(.2) rotate(0deg); }
+  40% { opacity:1; transform:translate(-50%,-50%) scale(1.1) rotate(90deg); }
+  100%{ opacity:0; transform:translate(-50%,-75%) scale(.4) rotate(180deg); }
+}
+@media(max-width:480px){ .nv-extra{ display:none; } }
+</style>
+
+<script>
+(function(){
+  var CLAVE = "navidadVisto";
+  var DIAS_MAX = 90; // el letrero aparece desde 90 días antes de Navidad
+  var esMovil = window.innerWidth < 600;
+  var puedeAnimar = (typeof Element !== "undefined") && (typeof Element.prototype.animate === "function");
+
+  function leer(){ try { return localStorage.getItem(CLAVE); } catch(e){ return null; } }
+  function guardar(){ try { localStorage.setItem(CLAVE, "1"); } catch(e){} }
+  function rnd(a, b){ return a + Math.random() * (b - a); }
+  function pick(arr){ return arr[Math.floor(Math.random() * arr.length)]; }
+
+  /* =============== AMBIENTE PERMANENTE =============== */
+  var iniciado = false;
+
+  function iniciarNavidad(){
+    if (iniciado) return;
+    iniciado = true;
+
+    document.getElementById("nvFondo").classList.add("activo");
+
+    /* ---------- Luces ---------- */
+    function construirLuces(){
+      var cont = document.getElementById("nvLuces");
+      cont.innerHTML = "";
+      var w = window.innerWidth;
+      var paso = w < 600 ? 30 : 38;
+      var n = Math.ceil(w / paso) + 2;
+      var arco = 6;
+      var colores = ["#ff3b3b", "#2ecc71", "#ffd23f", "#3da5ff", "#ff7ad9"];
+      var pts = [];
+      for (var i = 0; i < n; i++){
+        pts.push([i * paso, 4 + 11 * Math.sin(Math.PI * (i % arco) / arco)]);
+      }
+      var NS = "http://www.w3.org/2000/svg";
+      var svg = document.createElementNS(NS, "svg");
+      svg.setAttribute("width", w);
+      svg.setAttribute("height", 34);
+      var poly = document.createElementNS(NS, "polyline");
+      poly.setAttribute("points", pts.map(function(p){ return p[0] + "," + p[1]; }).join(" "));
+      poly.setAttribute("fill", "none");
+      poly.setAttribute("stroke", "#1d4d2f");
+      poly.setAttribute("stroke-width", "1.6");
+      poly.setAttribute("stroke-linejoin", "round");
+      svg.appendChild(poly);
+      cont.appendChild(svg);
+      for (var j = 0; j < n; j++){
+        var foco = document.createElement("div");
+        foco.className = "nv-foco";
+        foco.style.left = (pts[j][0] - 4) + "px";
+        foco.style.top = (pts[j][1] + 1) + "px";
+        foco.style.setProperty("--c", colores[j % colores.length]);
+        foco.style.animationDelay = (-(j % 5) * 0.36) + "s";
+        cont.appendChild(foco);
+      }
+    }
+    construirLuces();
+    var tResize;
+    window.addEventListener("resize", function(){
+      clearTimeout(tResize);
+      tResize = setTimeout(construirLuces, 200);
+    });
+
+    /* ---------- Estrellitas que titilan ---------- */
+    var contEstrellas = document.getElementById("nvEstrellas");
+    var nEstrellas = esMovil ? 5 : 8;
+    for (var e = 0; e < nEstrellas; e++){
+      var s = document.createElement("span");
+      s.className = "nv-estrella";
+      s.textContent = "✦";
+      s.style.left = rnd(4, 94) + "%";
+      s.style.top = rnd(9, 40) + "%";
+      s.style.fontSize = rnd(9, 15) + "px";
+      s.style.animationDuration = rnd(2.2, 4.2) + "s";
+      s.style.animationDelay = (-rnd(0, 4)) + "s";
+      contEstrellas.appendChild(s);
+    }
+
+    /* ---------- Nieve ---------- */
+    var lluvia = document.getElementById("nvLluvia");
+    var pila = document.getElementById("nvPila");
+    var MAX = esMovil ? 38 : 60;
+    var PASO = esMovil ? 260 : 190;
+    var ALTO_MAX = esMovil ? 32 : 46;
+    var enVuelo = 0;
+    var enVueloViento = 0;
+    var altoPila = 0;
+
+    function pintarPila(){
+      pila.style.height = altoPila + "px";
+      pila.style.opacity = altoPila > 2 ? 1 : 0;
+    }
+    function crecerPila(){
+      if (altoPila >= ALTO_MAX) return;
+      altoPila = Math.min(ALTO_MAX, altoPila + 0.6);
+      pintarPila();
+    }
+
+    function crearCopo(){
+      if (enVuelo >= MAX || document.hidden) return;
+      var r = Math.random(), tam, dur, sway, nivel;
+      if (r < 0.5){ nivel = 0; tam = rnd(2, 3.5); dur = rnd(9, 13); sway = rnd(14, 28); }
+      else if (r < 0.8){ nivel = 1; tam = rnd(4, 5.5); dur = rnd(7, 10); sway = rnd(24, 42); }
+      else { nivel = 2; tam = rnd(6, 8); dur = rnd(5.5, 8); sway = rnd(34, 58); }
+
+      var el = document.createElement("div");
+      el.className = "nv-copo";
+      el.style.left = rnd(8, 92) + "%";
+      el.style.width = tam.toFixed(1) + "px";
+      el.style.height = tam.toFixed(1) + "px";
+      el.style.opacity = nivel === 0 ? 0.75 : (nivel === 1 ? 0.88 : 0.95);
+      if (nivel === 2) el.style.filter = "blur(0.8px)";
+      el.style.setProperty("--sway", sway.toFixed(0));
+      el.style.animationDuration = dur.toFixed(2) + "s";
+      lluvia.appendChild(el);
+      enVuelo++;
+      el.addEventListener("animationend", function(){
+        el.remove();
+        enVuelo--;
+        if (nivel > 0 && Math.random() < 0.3) crecerPila();
+      });
+    }
+
+    function crearCopoViento(){
+      if (enVueloViento >= (esMovil ? 2 : 3) || document.hidden) return;
+      if (Math.random() > 0.6) return;
+      var dir = Math.random() < 0.5 ? 1 : -1;
+      var el = document.createElement("div");
+      el.className = "nv-viento";
+      el.textContent = "❄️";
+      el.style.left = (dir === 1 ? rnd(8, 40) : rnd(60, 92)) + "%";
+      el.style.fontSize = rnd(18, 30).toFixed(0) + "px";
+      el.style.setProperty("--dx", (dir * rnd(35, 70)).toFixed(0));
+      el.style.setProperty("--sway", rnd(25, 50).toFixed(0));
+      el.style.animationDuration = rnd(10, 15).toFixed(1) + "s";
+      lluvia.appendChild(el);
+      enVueloViento++;
+      el.addEventListener("animationend", function(){
+        el.remove();
+        enVueloViento--;
+        if (Math.random() < 0.4) crecerPila();
+      });
+    }
+
+    /* Ráfagas de viento: empujan toda la nevada hacia un lado y regresa */
+    var rafagaActiva = false;
+    function rafaga(dir){
+      if (rafagaActiva || !puedeAnimar) return;
+      rafagaActiva = true;
+      var d = dir * 9;
+      var a = lluvia.animate([
+        { transform: "translateX(0vw)" },
+        { transform: "translateX(" + d + "vw)", offset: 0.4 },
+        { transform: "translateX(0vw)" }
+      ], { duration: 5200, easing: "ease-in-out" });
+      a.onfinish = function(){ rafagaActiva = false; };
+    }
+    function programarRafaga(){
+      setTimeout(function(){
+        rafaga(Math.random() < 0.5 ? 1 : -1);
+        programarRafaga();
+      }, rnd(14000, 26000));
+    }
+    programarRafaga();
+
+    /* Al hacer scroll: viento fuerte y se sacude la nieve acumulada */
+    var ultimaSacudida = 0;
+    window.addEventListener("scroll", function(){
+      var ahora = Date.now();
+      if (ahora - ultimaSacudida < 1400) return;
+      ultimaSacudida = ahora;
+      rafaga(Math.random() < 0.5 ? 1 : -1);
+      if (altoPila > 3){
+        altoPila = altoPila * 0.25;
+        pintarPila();
+      }
+    }, { passive: true });
+
+    setInterval(crearCopo, PASO);
+    setInterval(crearCopoViento, 3200);
+
+    /* ---------- Estrella fugaz (ocasional) ---------- */
+    function estrellaFugaz(){
+      if (!puedeAnimar || document.hidden) return;
+      var el = document.createElement("div");
+      el.className = "nv-fugaz";
+      el.style.left = (rnd(10, 55) * window.innerWidth / 100) + "px";
+      el.style.top = (rnd(8, 25) * window.innerHeight / 100) + "px";
+      contEstrellas.appendChild(el);
+      var a = el.animate([
+        { transform: "rotate(30deg) translateX(0px)", opacity: 0 },
+        { transform: "rotate(30deg) translateX(60px)", opacity: 1, offset: 0.15 },
+        { transform: "rotate(30deg) translateX(300px)", opacity: 0 }
+      ], { duration: 1100, easing: "ease-in" });
+      a.onfinish = function(){ el.remove(); };
+    }
+    setInterval(function(){ if (Math.random() < 0.3) estrellaFugaz(); }, 15000);
+
+    /* ---------- Trineo de Santa (muy de vez en cuando, uno a la vez) ---------- */
+    var trineoActivo = false;
+    function lanzarTrineo(){
+      if (trineoActivo || !puedeAnimar || document.hidden) return;
+      trineoActivo = true;
+      var el = document.createElement("div");
+      el.className = "nv-trineo";
+      el.innerHTML = '<span>🦌</span><span>🦌</span><span class="nv-sleigh">🛷<i>🎅</i></span><span class="nv-brillo">✨</span>';
+      el.style.top = rnd(10, 22).toFixed(0) + "vh";
+      document.getElementById("nvFondo").appendChild(el);
+      var W = window.innerWidth;
+      var a = el.animate([
+        { transform: "translate(" + (W + 20) + "px, 0px)" },
+        { transform: "translate(" + (W * 0.55) + "px, -14px)", offset: 0.4 },
+        { transform: "translate(" + (W * 0.2) + "px, 8px)", offset: 0.75 },
+        { transform: "translate(-320px, -10px)" }
+      ], { duration: esMovil ? 11000 : 15000, easing: "linear" });
+      a.onfinish = function(){ el.remove(); trineoActivo = false; };
+    }
+    setInterval(function(){ if (Math.random() < 0.09) lanzarTrineo(); }, 10000);
+
+    /* ---------- Cuenta regresiva / FELIZ NAVIDAD ---------- */
+    var contador = document.getElementById("nvContador");
+    var txt = document.getElementById("nvContadorTxt");
+    var chispasTimer = null;
+
+    function iniciarChispas(){
+      if (chispasTimer) return;
+      chispasTimer = setInterval(function(){
+        if (document.hidden) return;
+        var w = contador.offsetWidth, h = contador.offsetHeight;
+        var ch = document.createElement("span");
+        ch.className = "nv-chispa";
+        ch.textContent = Math.random() < 0.5 ? "✦" : "✨";
+        var ang = Math.random() * Math.PI * 2;
+        ch.style.left = (w / 2 + Math.cos(ang) * (w / 2 + rnd(0, 12))) + "px";
+        ch.style.top = (h / 2 + Math.sin(ang) * (h / 2 + rnd(0, 12))) + "px";
+        ch.style.fontSize = rnd(10, 18).toFixed(0) + "px";
+        contador.appendChild(ch);
+        ch.addEventListener("animationend", function(){ ch.remove(); });
+      }, 130);
+    }
+    function detenerChispas(){
+      if (chispasTimer){ clearInterval(chispasTimer); chispasTimer = null; }
+    }
+
+    function actualizarContador(){
+      var hoy = new Date();
+      var hoy0 = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
+      var navidad = new Date(hoy.getFullYear(), 11, 25);
+      var dias = Math.round((navidad - hoy0) / 86400000);
+
+      if (dias < 0 || dias > DIAS_MAX){
+        contador.style.display = "none";
+        detenerChispas();
+        return;
+      }
+      contador.style.display = "block";
+      if (dias === 0){
+        contador.classList.add("feliz");
+        txt.textContent = "🎄 ¡FELIZ NAVIDAD! 🎄";
+        iniciarChispas();
+      } else {
+        contador.classList.remove("feliz");
+        detenerChispas();
+        if (dias === 1) txt.textContent = "🎄 ¡Mañana es Navidad!";
+        else txt.innerHTML = "🎄 Faltan " + dias + ' días<span class="nv-extra"> para Navidad</span>';
+      }
+    }
+    actualizarContador();
+    setInterval(actualizarContador, 3600000);
+  }
+
+  /* =============== PIÑATA (solo la primera vez) =============== */
+  var overlay = document.getElementById("nvOverlay");
+  var contenido = document.getElementById("nvContenido");
+  var pinata = document.getElementById("nvPinata");
+  var terminado = false;
+
+  function terminarFiesta(){
+    if (terminado) return;
+    terminado = true;
+    overlay.classList.add("oculto");
+    document.getElementById("nvLluviaFiesta").innerHTML = "";
+    guardar();
+    iniciarNavidad();
+  }
+
+  function lanzarFiesta(ox, oy){
+    var capa = document.getElementById("nvLluviaFiesta");
+    var vh = window.innerHeight;
+    var emojis = ["🍬", "🍭", "🍊", "🥜", "⭐", "🎉", "🎊", "🔔", "🎁", "🎄"];
+    var colores = ["#e63946", "#1fa45a", "#ffc414", "#2b7de9", "#ff8a00", "#e0409b", "#ffffff"];
+    var total = esMovil ? 55 : 80;
+    var pendientes = total + 1;
+    function fin(){ pendientes--; if (pendientes <= 0) terminarFiesta(); }
+
+    var d = document.createElement("div");
+    d.className = "nv-destello";
+    d.style.left = ox + "px";
+    d.style.top = oy + "px";
+    capa.appendChild(d);
+    var ad = d.animate([
+      { transform: "scale(0.2)", opacity: 1 },
+      { transform: "scale(3.2)", opacity: 0 }
+    ], { duration: 520, easing: "ease-out" });
+    ad.onfinish = function(){ d.remove(); fin(); };
+
+    for (var i = 0; i < total; i++){
+      (function(){
+        var el = document.createElement("div");
+        if (Math.random() < 0.5){
+          el.className = "nv-conf nv-papel";
+          el.style.background = pick(colores);
+        } else {
+          el.className = "nv-conf nv-emoji";
+          el.textContent = pick(emojis);
+          el.style.fontSize = rnd(18, 30).toFixed(0) + "px";
+        }
+        el.style.left = ox + "px";
+        el.style.top = oy + "px";
+        capa.appendChild(el);
+
+        var ang = Math.random() * Math.PI * 2;
+        var dist = rnd(110, esMovil ? 250 : 380);
+        var dx = Math.cos(ang) * dist;
+        var py = Math.sin(ang) * dist * 0.8;
+        var caida = (vh - oy) + rnd(40, 160);
+        var a = el.animate([
+          { transform: "translate(0px,0px) rotate(0deg) scale(0.4)", opacity: 1, easing: "cubic-bezier(.12,.75,.3,1)" },
+          { transform: "translate(" + dx.toFixed(0) + "px," + py.toFixed(0) + "px) rotate(" + rnd(90, 360).toFixed(0) + "deg) scale(1)", opacity: 1, offset: 0.32, easing: "cubic-bezier(.5,0,.9,.55)" },
+          { transform: "translate(" + (dx * 1.2 + rnd(-30, 30)).toFixed(0) + "px," + caida.toFixed(0) + "px) rotate(" + rnd(360, 900).toFixed(0) + "deg) scale(1)", opacity: 0.9 }
+        ], { duration: rnd(2200, 3600), fill: "forwards" });
+        a.onfinish = function(){ el.remove(); fin(); };
+      })();
+    }
+    // Seguro por si el navegador pausa las animaciones (pestaña en segundo plano)
+    setTimeout(terminarFiesta, 5500);
+  }
+
+  function romperPinata(){
+    if (overlay.classList.contains("festejando")) return;
+    var r = pinata.getBoundingClientRect();
+    var ox = r.left + r.width / 2;
+    var oy = r.top + r.height * 0.55;
+    // Desde este instante la página ya se puede usar: se quita lo oscuro y el bloqueo
+    overlay.classList.add("festejando");
+    contenido.classList.add("rompe");
+    if (puedeAnimar) lanzarFiesta(ox, oy);
+    else terminarFiesta();
+  }
+  pinata.addEventListener("click", romperPinata);
+
+  /* =============== ARRANQUE =============== */
+  if (leer()){
+    // Ya vio la piñata antes: no sale, y el ambiente navideño arranca directo
+    overlay.classList.add("oculto");
+    iniciarNavidad();
+  }
+})();
+</script>
+<!-- ══════════════ FIN ANUNCIO NAVIDAD ══════════════ -->
+
+</body>
+</html>
 
 <!-- AVISO COMERCIAL DESTELLANTE -->
 <style>
