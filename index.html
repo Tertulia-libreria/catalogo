@@ -41,7 +41,7 @@ html, body {
 
 .banner-carrusel-item img {
   width: 100%;
-  height: 380x;
+  height: 380px;
   object-fit: cover;
   border-radius: 12px;
 }
@@ -234,23 +234,73 @@ h1, h2, h3 {
    QUIÉNES SOMOS
 ========================= */
 .acordeon {
+  width: calc(100% - 24px);
   max-width: 800px;
-  margin: 20px auto;
-  border-radius: 10px;
+  margin: 40px auto 20px;
+  border: 2px solid #d4af37;
+  border-radius: 14px;
+  overflow: hidden;
   background: #fff;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 14px rgba(13,71,161,0.15);
 }
 
 .acordeon-titulo {
-  padding: 18px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border: none;
   background: #0d47a1;
   color: white;
+  font-family: "Georgia", serif;
+  font-size: 21px;
+  font-weight: bold;
+  text-align: left;
   cursor: pointer;
 }
 
+.acordeon-flecha {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  fill: none;
+  stroke: #d4af37;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.35s ease;
+}
+
+.acordeon.abierto .acordeon-flecha {
+  transform: rotate(180deg);
+}
+
 .acordeon-contenido {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.35s ease, visibility 0.35s;
+}
+
+.acordeon.abierto .acordeon-contenido {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+
+.acordeon-recorte {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.acordeon-texto {
   padding: 20px;
-  display: none;
+  line-height: 1.7;
+  white-space: pre-line;
 }
 
 /* =========================
@@ -485,6 +535,7 @@ footer {
 }
 
 .modal-texto {
+  white-space: pre-line;
   font-size: 15px;
   line-height: 1.6;
   overflow-y: auto;
@@ -1298,94 +1349,83 @@ footer {
 <div class="carrusel">
   
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/ecos_de_almas_y_fuego.webp',
-             'Ecos de almas y fuego',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/ecos_de_almas_y_fuego.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/el_verano_en_que_mi_madre_tuvo_los_ojos_verdes.webp"
+           data-titulo="El verano en que mi madre tuvo los ojos verdes"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/el_verano_en_que_mi_madre_tuvo_los_ojos_verdes.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/mortal_y_inmortal.webp',
-             'Mortal y inmortal',
-             ' 
-'
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/mortal_y_inmortal.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_cara_oculta_de_sheinbaum.webp"
+           data-titulo="La cara oculta de Sheinbaum"
+           data-texto=" &#10;"
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_cara_oculta_de_sheinbaum.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/saciar_a_la_bestia.webp',
-             'Saciar a la bestia',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/saciar_a_la_bestia.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/ines_del_alma_mia.webp"
+           data-titulo="Ines del alma mía"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/ines_del_alma_mia.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/murdoku.webp',
-             'Murdoku',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/murdoku.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/el_placer_de_leer_cada_dia.webp"
+           data-titulo="El placer de leer cada día"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/el_placer_de_leer_cada_dia.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_hora_antes_del_alba.webp',
-             'La hora antes del alba',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_hora_antes_del_alba.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/pensar_rapido_pensar_despacio.webp"
+           data-titulo="Pensar rapido, pensar despacio"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/pensar_rapido_pensar_despacio.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/si_no_crees_en_dios_te_doy_su_telefono.webp',
-             'Si no crees en dios, te doy su telefono',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/si_no_crees_en_dios_te_doy_su_telefono.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/en_sus_marcas_listos_a_crecer.webp"
+           data-titulo="En sus marcas listos A crecer"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/en_sus_marcas_listos_a_crecer.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/influir_en_las_masas.webp',
-             'Influir en las masas',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/influir_en_las_masas.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/villanos_disney_fuego_y_destino.webp"
+           data-titulo=" villanos Disney/ Fuego y destino"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/villanos_disney_fuego_y_destino.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/bluelock_1.webp',
-             'Bluelock 1',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/bluelock_1.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/invocando_al_jinete.webp"
+           data-titulo="Invocando al jinete"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/invocando_al_jinete.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_mecanica_del_corazon.webp',
-             'La mecanica del corazon ',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_mecanica_del_corazon.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/elegirte_no_es_egoismo.webp"
+           data-titulo="Elegirte no es egoismo"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/elegirte_no_es_egoismo.webp">
       </div>
     
       <div class="carrusel-item"
-           onclick="abrirLibro(
-             'https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_carretera.webp',
-             'La carretera',
-             ''
-           )">
-        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/la_carretera.webp">
+           data-img="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/narnia_6_la_silla_de_plata.webp"
+           data-titulo="Narnia 6 La silla de plata"
+           data-texto=""
+           onclick="abrirLibro(this.dataset.img, this.dataset.titulo, this.dataset.texto)">
+        <img src="https://pub-9b73f653292e44e9a1c0843cdc18796f.r2.dev/narnia_6_la_silla_de_plata.webp">
       </div>
     
 </div>
@@ -1470,12 +1510,18 @@ footer {
 </div>
 
 <!-- QUIÉNES SOMOS -->
-<div class="acordeon">
-  <div class="acordeon-titulo" onclick="toggleAcordeon()">¿Quiénes somos?</div>
+<div class="acordeon" id="acordeon">
+  <button type="button" class="acordeon-titulo" id="acordeonBtn"
+          aria-expanded="false" aria-controls="acordeonTxt" onclick="toggleAcordeon()">
+    <span>📖 ¿Quiénes somos?</span>
+    <svg class="acordeon-flecha" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+  </button>
   <div class="acordeon-contenido" id="acordeonTxt">
-    En Librería Tertulia creemos, desde nuestros inicios en 2016, que los libros tienen la capacidad de acercar a las personas, abrir mundos y transformar vidas. Nacimos ante una necesidad real: en nuestra localidad no existían librerías, y conseguir un libro implicaba viajar a otras ciudades o comprar en línea con altos costos y largas esperas.
+    <div class="acordeon-recorte">
+      <div class="acordeon-texto">En Librería Tertulia creemos, desde nuestros inicios en 2016, que los libros tienen la capacidad de acercar a las personas, abrir mundos y transformar vidas. Nacimos ante una necesidad real: en nuestra localidad no existían librerías, y conseguir un libro implicaba viajar a otras ciudades o comprar en línea con altos costos y largas esperas.
 Por eso creamos un espacio accesible para todo tipo de lector, donde es posible encontrar historias, aprendizaje y cultura sin complicaciones. A lo largo de estos años hemos trabajado para ofrecer precios accesibles, títulos seleccionados con cariño y un servicio cercano, porque en Tertulia creemos que leer no debe ser un lujo, sino una puerta siempre abierta.
-Nuestro objetivo es seguir creciendo, ampliar nuestro catálogo y convertirnos en la librería número uno de la localidad, siendo un punto de encuentro para quienes comparten el amor por la lectura.
+Nuestro objetivo es seguir creciendo, ampliar nuestro catálogo y convertirnos en la librería número uno de la localidad, siendo un punto de encuentro para quienes comparten el amor por la lectura.</div>
+    </div>
   </div>
 </div>
 
@@ -1500,6 +1546,7 @@ Nuestro objetivo es seguir creciendo, ampliar nuestro catálogo y convertirnos e
         <img src="https://i.ibb.co/jPhVcd5Q/Screenshot-20251212-111249-3.jpg">
       </div>
     
+  </div>
 </div>
 
 <!-- MAPA -->
@@ -1511,7 +1558,7 @@ Nuestro objetivo es seguir creciendo, ampliar nuestro catálogo y convertirnos e
 
 <!-- FOOTER -->
 <footer>
-  © 2025 Tertulia Librería — Todos los derechos reservados.
+  © <span id="anio">2026</span> Tertulia Librería — Todos los derechos reservados.
 </footer>
 
 
@@ -1533,9 +1580,11 @@ Nuestro objetivo es seguir creciendo, ampliar nuestro catálogo y convertirnos e
 
 
 <script>
+document.getElementById("anio").textContent = new Date().getFullYear();
+
 function toggleAcordeon(){
-  const c = document.getElementById("acordeonTxt");
-  c.style.display = c.style.display === "block" ? "none" : "block";
+  const abierto = document.getElementById("acordeon").classList.toggle("abierto");
+  document.getElementById("acordeonBtn").setAttribute("aria-expanded", abierto);
 }
 
 /* ===== CARRUSEL INFINITO + ZOOM ===== */
