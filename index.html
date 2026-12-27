@@ -630,485 +630,410 @@ footer {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Demo - Anuncio Navidad</title>
+<title>Demo - Anuncio Año Nuevo</title>
 <!-- Solo para probar la demo (NO lo pegues en tu página): le da altura para poder hacer scroll -->
 <style>body{margin:0;background:#f4f7ff;min-height:250vh;}</style>
 </head>
 <body>
 
-<!-- ══════════════ INICIO ANUNCIO NAVIDAD 🎄 ══════════════
-     Copia desde aquí hasta "FIN ANUNCIO NAVIDAD" y pégalo
+<!-- ══════════════ INICIO ANUNCIO AÑO NUEVO 🥂 ══════════════
+     Copia desde aquí hasta "FIN ANUNCIO AÑO NUEVO" y pégalo
      justo antes de </body>.
-     Quita el bloque de temporada anterior (Halloween / Día de Muertos).
+     Quita el bloque de Navidad para que no se encimen.
 ═══════════════════════════════════════════════════════════ -->
 
-<!-- ---------- PIÑATA (solo la primera vez) ---------- -->
-<div id="nvOverlay">
-  <div id="nvContenido">
-    <div id="nvTextoChico">toca la piñata para festejar la Navidad 🎄</div>
-    <div id="nvTitulo">¡ROMPE LA PIÑATA!</div>
-    <button id="nvPinata" type="button" aria-label="Romper la piñata">
-      <svg viewBox="0 0 220 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <radialGradient id="nvOro" cx="40%" cy="35%" r="75%">
-            <stop offset="0%" stop-color="#fff2a8"/>
-            <stop offset="60%" stop-color="#ffc414"/>
-            <stop offset="100%" stop-color="#e08a00"/>
-          </radialGradient>
-        </defs>
-        <line x1="110" y1="0" x2="110" y2="42" stroke="#8b5a2b" stroke-width="3" stroke-linecap="round"/>
-        <polygon points="96.5,112.6 110.0,42.0 123.5,112.6" fill="#e63946" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="102.6" y1="80.8" x2="117.4" y2="80.8" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="105.7" y1="64.6" x2="114.3" y2="64.6" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="110.0" cy="42.0" r="6" fill="#fff6c9" stroke="#e63946" stroke-width="2"/>
-        <polygon points="127.7,114.6 191.3,81.2 144.5,135.7" fill="#1fa45a" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="156.3" y1="99.6" x2="165.6" y2="111.2" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="171.0" y1="91.9" x2="176.3" y2="98.6" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="191.3" cy="81.2" r="6" fill="#fff6c9" stroke="#1fa45a" stroke-width="2"/>
-        <polygon points="145.5,140.3 211.4,169.1 139.5,166.6" fill="#ffc414" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="175.2" y1="153.3" x2="171.9" y2="167.7" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="190.3" y1="159.9" x2="188.4" y2="168.3" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="211.4" cy="169.1" r="6" fill="#fff6c9" stroke="#ffc414" stroke-width="2"/>
-        <polygon points="136.6,170.2 155.1,239.7 112.3,181.9" fill="#2b7de9" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="145.0" y1="201.5" x2="131.6" y2="207.9" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="149.2" y1="217.5" x2="141.4" y2="221.2" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="155.1" cy="239.7" r="6" fill="#fff6c9" stroke="#2b7de9" stroke-width="2"/>
-        <polygon points="107.7,181.9 64.9,239.7 83.4,170.2" fill="#ff8a00" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="88.4" y1="207.9" x2="75.0" y2="201.5" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="78.6" y1="221.2" x2="70.8" y2="217.5" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="64.9" cy="239.7" r="6" fill="#fff6c9" stroke="#ff8a00" stroke-width="2"/>
-        <polygon points="80.5,166.6 8.6,169.1 74.5,140.3" fill="#e0409b" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="48.1" y1="167.7" x2="44.8" y2="153.3" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="31.6" y1="168.3" x2="29.7" y2="159.9" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="8.6" cy="169.1" r="6" fill="#fff6c9" stroke="#e0409b" stroke-width="2"/>
-        <polygon points="75.5,135.7 28.7,81.2 92.3,114.6" fill="#7b3fe4" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5" stroke-linejoin="round"/>
-        <line x1="54.4" y1="111.2" x2="63.7" y2="99.6" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <line x1="43.7" y1="98.6" x2="49.0" y2="91.9" stroke="#ffffff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 3"/>
-        <circle cx="28.7" cy="81.2" r="6" fill="#fff6c9" stroke="#7b3fe4" stroke-width="2"/>
-        <circle cx="110" cy="146" r="40" fill="url(#nvOro)" stroke="#ffffff" stroke-opacity=".7" stroke-width="2"/>
-        <circle cx="110" cy="146" r="29" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 4"/>
-        <ellipse cx="98" cy="132" rx="9" ry="5" fill="#ffffff" fill-opacity=".55" transform="rotate(-30 98 132)"/>
-      </svg>
+<!-- ---------- BRINDIS (solo la primera vez) ---------- -->
+<div id="nyOverlay">
+  <div id="nyContenido">
+    <div id="nyTextoChico">toca las copas para brindar 🥂</div>
+    <div id="nyTitulo">¡BRINDA PARA CELEBRAR!</div>
+    <button id="nyCopas" type="button" aria-label="Brindar">
+      <div id="nyCopaI" class="ny-copa">
+        <svg viewBox="0 0 60 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="nyOroG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff3b0"/>
+              <stop offset=".5" stop-color="#f5c542"/>
+              <stop offset="1" stop-color="#d9962b"/>
+            </linearGradient>
+          </defs>
+          <path d="M16.4 34 H43.6 L41.6 98 Q40 115 30 117 Q20 115 18.4 98 Z" fill="url(#nyOroG)" opacity=".95"/>
+          <circle class="ny-bub" cx="25" cy="104" r="1.8" fill="#fff"/>
+          <circle class="ny-bub" style="animation-delay:-.9s" cx="33" cy="108" r="1.4" fill="#fff"/>
+          <circle class="ny-bub" style="animation-delay:-1.7s" cx="29" cy="100" r="1.1" fill="#fff"/>
+          <circle class="ny-bub" style="animation-delay:-2.3s" cx="36" cy="102" r="1.6" fill="#fff"/>
+          <path d="M14 6 H46 L42 98 Q40 118 30 120 Q20 118 18 98 Z" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.9)" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M19 12 L22.5 96" stroke="rgba(255,255,255,.65)" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+          <rect x="28.2" y="119" width="3.6" height="62" rx="1.8" fill="rgba(255,255,255,.85)"/>
+          <ellipse cx="30" cy="184" rx="19" ry="5" fill="rgba(255,255,255,.8)"/>
+          <ellipse cx="30" cy="182.8" rx="19" ry="4" fill="rgba(255,255,255,.35)"/>
+        </svg>
+      </div>
+      <div id="nyCopaD" class="ny-copa">
+        <svg viewBox="0 0 60 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16.4 34 H43.6 L41.6 98 Q40 115 30 117 Q20 115 18.4 98 Z" fill="url(#nyOroG)" opacity=".95"/>
+          <circle class="ny-bub" style="animation-delay:-.5s" cx="26" cy="106" r="1.5" fill="#fff"/>
+          <circle class="ny-bub" style="animation-delay:-1.3s" cx="34" cy="103" r="1.9" fill="#fff"/>
+          <circle class="ny-bub" style="animation-delay:-2s" cx="30" cy="109" r="1.2" fill="#fff"/>
+          <circle class="ny-bub" style="animation-delay:-2.5s" cx="23" cy="101" r="1.1" fill="#fff"/>
+          <path d="M14 6 H46 L42 98 Q40 118 30 120 Q20 118 18 98 Z" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.9)" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M19 12 L22.5 96" stroke="rgba(255,255,255,.65)" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+          <rect x="28.2" y="119" width="3.6" height="62" rx="1.8" fill="rgba(255,255,255,.85)"/>
+          <ellipse cx="30" cy="184" rx="19" ry="5" fill="rgba(255,255,255,.8)"/>
+          <ellipse cx="30" cy="182.8" rx="19" ry="4" fill="rgba(255,255,255,.35)"/>
+        </svg>
+      </div>
+      <span id="nyPunto"></span>
     </button>
+    <div id="nyAnio"><span id="nyAnioTxt">2027</span></div>
   </div>
-  <div id="nvLluviaFiesta"></div>
+  <div id="nyFiesta"></div>
 </div>
 
-<!-- ---------- AMBIENTE NAVIDEÑO (permanente) ---------- -->
-<div id="nvFondo">
-  <div id="nvEstrellas"></div>
-  <div id="nvLluvia"></div>
-  <div id="nvPila"></div>
-  <div id="nvLuces"></div>
+<!-- ---------- AMBIENTE AÑO NUEVO (permanente) ---------- -->
+<div id="nyFondo">
+  <div id="nyLluvia"></div>
+  <div id="nyGlobos"></div>
+  <div id="nyBurst"></div>
 </div>
 
 <!-- Letrero con cuenta regresiva (arriba a la izquierda; se queda en la parte alta de la página, no te sigue al hacer scroll) -->
-<div id="nvContador"><span id="nvContadorTxt"></span></div>
+<div id="nyContador"><span id="nyContadorTxt"></span></div>
 
 <style>
-/* ===== PIÑATA ===== */
-#nvOverlay{
+/* ===== BRINDIS ===== */
+#nyOverlay{
   position:fixed; inset:0; z-index:99999;
-  background:radial-gradient(ellipse at 50% 40%, rgba(25,40,90,.88), rgba(6,10,28,.94));
+  background:radial-gradient(ellipse at 50% 40%, rgba(34,30,78,.90), rgba(5,6,20,.95));
   display:flex; align-items:center; justify-content:center; overflow:hidden;
   transition:background .3s ease, opacity .8s ease, visibility .8s ease;
 }
-#nvOverlay.oculto{ opacity:0; visibility:hidden; pointer-events:none; }
-#nvOverlay.festejando{ background:transparent; pointer-events:none; }
+#nyOverlay.oculto{ opacity:0; visibility:hidden; pointer-events:none; }
+#nyOverlay.festejando{ background:transparent; pointer-events:none; }
 
-#nvContenido{
+#nyContenido{
   text-align:center; z-index:2;
   display:flex; flex-direction:column; align-items:center;
-  animation:nvAparece .6s ease;
+  animation:nyAparece .6s ease;
+  transition:opacity .8s ease;
 }
-#nvContenido.rompe{ animation:nvPop .28s ease-out forwards; }
-#nvTextoChico{ color:#f3f6ff; font-size:14px; letter-spacing:1px; margin-bottom:8px; opacity:.85; padding:0 14px; }
-#nvTitulo{
-  font-family:Georgia,"Times New Roman",serif; font-size:36px; font-weight:bold; color:#fff;
-  margin:0 0 4px; padding:0 10px;
-  text-shadow:0 2px 0 #b3122a, 0 0 18px rgba(255,211,107,.6);
+#nyContenido.sale{ opacity:0; }
+#nyTextoChico{ color:#f3f0ff; font-size:14px; letter-spacing:1px; margin-bottom:8px; opacity:.85; padding:0 14px; transition:opacity .3s ease; }
+#nyContenido.brindo #nyTextoChico{ opacity:0; }
+#nyTitulo{
+  font-family:Georgia,"Times New Roman",serif; font-size:34px; font-weight:bold; color:#fff3c4;
+  margin:0 0 6px; padding:0 10px;
+  text-shadow:0 2px 0 #8a5d00, 0 0 20px rgba(245,197,66,.65);
 }
-#nvPinata{
-  background:none; border:0; padding:0; cursor:pointer; width:210px;
-  transform-origin:50% 0; animation:nvBalanceo 2.4s ease-in-out infinite alternate;
-  -webkit-tap-highlight-color:transparent;
+#nyTitulo.pop{ animation:nyPop .45s ease-out; }
+@keyframes nyPop{ 0%{ transform:scale(.7); opacity:.3; } 60%{ transform:scale(1.18); opacity:1; } 100%{ transform:scale(1); } }
+@keyframes nyAparece{ from{ opacity:0; transform:scale(.85); } to{ opacity:1; transform:scale(1); } }
+
+#nyCopas{
+  position:relative; width:260px; height:230px; margin-top:6px; padding:0; border:0; background:none;
+  cursor:pointer; display:block; -webkit-tap-highlight-color:transparent;
 }
-#nvPinata svg{ width:100%; height:auto; display:block; overflow:visible; filter:drop-shadow(0 8px 14px rgba(0,0,0,.45)); }
-@keyframes nvBalanceo{ from{ transform:rotate(-7deg); } to{ transform:rotate(7deg); } }
-@keyframes nvAparece{ from{ opacity:0; transform:scale(.85); } to{ opacity:1; transform:scale(1); } }
-@keyframes nvPop{
-  0%{ transform:scale(1); opacity:1; }
-  60%{ transform:scale(1.25); opacity:1; }
-  100%{ transform:scale(1.5); opacity:0; }
+.ny-copa{
+  position:absolute; bottom:0; width:60px; height:200px; transform-origin:50% 100%;
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.5)) drop-shadow(0 0 10px rgba(245,197,66,.25));
+}
+.ny-copa svg{ width:100%; height:100%; display:block; overflow:visible; }
+#nyCopaI{ left:50px; transform:rotate(-13deg); animation:nyIdleI 2.2s ease-in-out infinite alternate; }
+#nyCopaD{ right:50px; transform:rotate(13deg); animation:nyIdleD 2.2s ease-in-out infinite alternate; }
+@keyframes nyIdleI{ from{ transform:rotate(-15deg); } to{ transform:rotate(-9deg); } }
+@keyframes nyIdleD{ from{ transform:rotate(15deg); } to{ transform:rotate(9deg); } }
+#nyCopas.choca #nyCopaI{ animation:nyChocaI .95s ease-in forwards; }
+#nyCopas.choca #nyCopaD{ animation:nyChocaD .95s ease-in forwards; }
+@keyframes nyChocaI{
+  0%  { transform:rotate(-12deg); animation-timing-function:ease-in; }
+  36% { transform:rotate(10.5deg); animation-timing-function:ease-out; }
+  52% { transform:rotate(8deg);   animation-timing-function:ease-in-out; }
+  100%{ transform:rotate(10deg); }
+}
+@keyframes nyChocaD{
+  0%  { transform:rotate(12deg); animation-timing-function:ease-in; }
+  36% { transform:rotate(-10.5deg); animation-timing-function:ease-out; }
+  52% { transform:rotate(-8deg);  animation-timing-function:ease-in-out; }
+  100%{ transform:rotate(-10deg); }
+}
+#nyPunto{ position:absolute; left:50%; top:44px; width:0; height:0; }
+.ny-bub{ animation:nyBub 2.6s ease-in infinite; }
+@keyframes nyBub{
+  0%  { transform:translateY(0); opacity:0; }
+  15% { opacity:.9; }
+  100%{ transform:translateY(-58px); opacity:0; }
 }
 @media(max-width:480px){
-  #nvTitulo{ font-size:27px; }
-  #nvPinata{ width:165px; }
+  #nyTitulo{ font-size:25px; }
 }
 
-/* Explosión de la piñata */
-#nvLluviaFiesta{ position:absolute; inset:0; pointer-events:none; overflow:hidden; }
-.nv-conf{ position:absolute; left:0; top:0; will-change:transform,opacity; pointer-events:none; }
-.nv-papel{ width:9px; height:15px; border-radius:2px; }
-.nv-emoji{ line-height:1; }
-.nv-destello{
-  position:absolute; width:120px; height:120px; margin:-60px 0 0 -60px; border-radius:50%;
-  background:radial-gradient(circle, rgba(255,245,200,.95), rgba(255,211,107,.5) 45%, rgba(255,211,107,0) 70%);
+/* Explosión del brindis y confeti (capa compartida) */
+#nyFiesta, #nyBurst{ position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.ny-conf{ position:absolute; left:0; top:0; will-change:transform,opacity; pointer-events:none; }
+.ny-emoji{ line-height:1; }
+.ny-destello{
+  position:absolute; width:110px; height:110px; margin:-55px 0 0 -55px; border-radius:50%;
+  background:radial-gradient(circle, rgba(255,250,215,.98), rgba(245,197,66,.55) 42%, rgba(245,197,66,0) 70%);
+  pointer-events:none;
+}
+.ny-chispa-rayo{
+  position:absolute; left:0; top:0; width:3px; height:16px; margin:-8px 0 0 -1.5px; border-radius:2px;
+  background:linear-gradient(to top, rgba(255,255,255,0), #ffe9a6 55%, #ffffff);
   pointer-events:none;
 }
 
 /* ===== AMBIENTE (nunca bloquea clics) ===== */
-#nvFondo{
+#nyFondo{
   position:fixed; inset:0; z-index:9998; pointer-events:none; overflow:hidden;
   opacity:0; transition:opacity 1.5s ease;
-  /* escarcha azul helado en las orillas */
+  /* luz champaña dorada en las orillas */
   box-shadow:
-    inset 0 0 140px rgba(110,175,240,.30),
-    inset 0 0 50px rgba(190,225,255,.22);
+    inset 0 0 140px rgba(245,197,66,.22),
+    inset 0 0 50px rgba(255,236,170,.16);
 }
-#nvFondo.activo{ opacity:1; }
-#nvEstrellas, #nvLuces{ position:absolute; inset:0; pointer-events:none; }
+#nyFondo.activo{ opacity:1; }
+#nyLluvia, #nyGlobos{ position:absolute; inset:0; pointer-events:none; }
 
-/* Luces navideñas */
-#nvLuces{ bottom:auto; height:34px; overflow:hidden; }
-#nvLuces svg{ position:absolute; left:0; top:0; }
-.nv-foco{
-  position:absolute; width:9px; height:13px;
-  border-radius:50% 50% 50% 50% / 40% 40% 60% 60%;
-  background:var(--c); box-shadow:0 0 8px 2px var(--c);
-  animation:nvFoco 1.8s ease-in-out infinite;
+/* Confeti metálico que cae */
+.ny-confeti{
+  position:absolute; top:-18px; will-change:transform;
+  animation-name:nyCae; animation-timing-function:linear; animation-fill-mode:forwards;
 }
-.nv-foco::before{
-  content:""; position:absolute; left:2px; top:-3px; width:5px; height:4px;
-  background:#1d4d2f; border-radius:1px;
-}
-@keyframes nvFoco{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
-
-/* Estrellas y estrella fugaz */
-.nv-estrella{
-  position:absolute; color:#ffd36b; text-shadow:0 0 6px rgba(255,200,80,.9);
-  animation:nvTitila ease-in-out infinite;
-}
-@keyframes nvTitila{
-  0%,100%{ opacity:.15; transform:scale(.7); }
-  50%{ opacity:.95; transform:scale(1.15); }
-}
-.nv-fugaz{
-  position:absolute; width:90px; height:2px; border-radius:2px; opacity:0;
-  background:linear-gradient(90deg, rgba(255,200,80,0), #ffd36b 70%, #ffffff);
-  filter:drop-shadow(0 0 3px #f5a623);
+@keyframes nyCae{
+  0%   { transform:translate(0,0) rotate(0deg) rotateX(0deg); }
+  25%  { transform:translate(calc(var(--sway) * 1px), 25vh) rotate(90deg) rotateX(180deg); }
+  50%  { transform:translate(calc(var(--sway) * -1px), 50vh) rotate(180deg) rotateX(360deg); }
+  75%  { transform:translate(calc(var(--sway) * 1px), 76vh) rotate(270deg) rotateX(540deg); }
+  100% { transform:translate(0, 106vh) rotate(360deg) rotateX(720deg); }
 }
 
-/* Nieve */
-#nvLluvia{ position:absolute; top:0; bottom:0; left:-20vw; right:-20vw; pointer-events:none; }
-.nv-copo{
-  position:absolute; top:-12px; border-radius:50%;
-  background:radial-gradient(circle at 35% 35%, #ffffff 0%, #ffffff 40%, #d6e8ff 100%);
-  box-shadow:0 0 0 1px rgba(110,165,230,.55), 0 0 5px rgba(80,140,225,.85);
-  will-change:transform;
-  animation-name:nvCae; animation-timing-function:linear; animation-fill-mode:forwards;
+/* Globos que suben */
+.ny-globo{
+  position:absolute; bottom:-160px; will-change:transform;
+  width:var(--w); height:calc(var(--w) * 1.22);
+  border-radius:50% 50% 46% 46% / 56% 56% 44% 44%;
+  background:radial-gradient(circle at 32% 28%, var(--g0) 0%, var(--g1) 45%, var(--g2) 100%);
+  box-shadow:inset -4px -6px 10px rgba(0,0,0,.16), 0 0 10px rgba(255,225,130,.3);
+  animation-name:nySube; animation-timing-function:linear; animation-fill-mode:forwards;
 }
-@keyframes nvCae{
-  0%   { transform:translate(0,0); }
-  25%  { transform:translate(calc(var(--sway) * 1px), 25vh); }
-  50%  { transform:translate(calc(var(--sway) * -1px), 50vh); }
-  75%  { transform:translate(calc(var(--sway) * 1px), 76vh); }
-  100% { transform:translate(0, 100vh); }
+.ny-globo::before{
+  content:""; position:absolute; left:50%; bottom:-6px; margin-left:-4px;
+  border-left:4px solid transparent; border-right:4px solid transparent; border-bottom:7px solid var(--g2);
 }
-/* Copos de nieve llevados por el viento */
-.nv-viento{
-  position:absolute; top:-30px; line-height:1; opacity:.9;
-  will-change:transform;
-  animation-name:nvViento; animation-timing-function:linear; animation-fill-mode:forwards;
+.ny-globo::after{
+  content:""; position:absolute; left:50%; top:calc(100% + 6px); width:1.5px; height:52px; margin-left:-.75px;
+  background:linear-gradient(rgba(255,255,255,.75), rgba(255,255,255,.08));
 }
-@keyframes nvViento{
-  0%   { transform:translate(0,0) rotate(0deg); }
-  20%  { transform:translate(calc(var(--dx) * 0.18vw + var(--sway) * 1px), 14vh) rotate(70deg); }
-  40%  { transform:translate(calc(var(--dx) * 0.38vw - var(--sway) * 1px), 30vh) rotate(150deg); }
-  60%  { transform:translate(calc(var(--dx) * 0.60vw + var(--sway) * 1px), 46vh) rotate(230deg); }
-  80%  { transform:translate(calc(var(--dx) * 0.82vw - var(--sway) * 1px), 68vh) rotate(300deg); }
-  100% { transform:translate(calc(var(--dx) * 1vw), 98vh) rotate(360deg); }
+@keyframes nySube{
+  0%   { transform:translate(0,0) rotate(-4deg); }
+  25%  { transform:translate(calc(var(--sway) * 1px), -26vh) rotate(4deg); }
+  50%  { transform:translate(calc(var(--sway) * -1px), -52vh) rotate(-4deg); }
+  75%  { transform:translate(calc(var(--sway) * 1px), -78vh) rotate(4deg); }
+  100% { transform:translate(0, calc(-100vh - 280px)) rotate(-3deg); }
 }
-
-/* Nieve acumulada abajo */
-#nvPila{
-  position:absolute; left:0; right:0; bottom:0; height:0; opacity:0;
-  background:linear-gradient(to bottom, #ffffff 0%, #e6f0fb 100%);
-  transition:height .9s linear, opacity .6s ease;
-  filter:drop-shadow(0 -2px 3px rgba(90,140,200,.45));
-}
-#nvPila::before{
-  content:""; position:absolute; left:0; right:0; top:-14px; height:15px;
-  background:radial-gradient(circle 15px at 50% 100%, #ffffff 14px, rgba(255,255,255,0) 15px) 0 0 / 30px 15px repeat-x;
-}
-
-/* Trineo de Santa */
-.nv-trineo{
-  position:absolute; left:0; display:flex; align-items:center;
-  font-size:30px; line-height:1; white-space:nowrap; will-change:transform;
-  filter:drop-shadow(0 3px 4px rgba(0,0,0,.28));
-}
-.nv-sleigh{ position:relative; }
-.nv-sleigh i{ position:absolute; left:3px; top:-10px; font-size:.62em; font-style:normal; }
-.nv-brillo{ margin-left:6px; font-size:.6em; animation:nvTitila .9s ease-in-out infinite; }
-@media(max-width:600px){ .nv-trineo{ font-size:24px; } }
 
 /* ===== LETRERO CUENTA REGRESIVA ===== */
-#nvContador{
-  position:absolute; top:36px; left:12px; z-index:9998; pointer-events:none;
+#nyContador{
+  position:absolute; top:12px; left:12px; z-index:9998; pointer-events:none;
   display:none; padding:5px 12px; white-space:nowrap;
-  font:600 12px/1.2 "Segoe UI",Arial,sans-serif; color:#fff;
-  background:linear-gradient(135deg,#b3122a,#0f6b3c);
-  border:1.5px solid #ffd36b; border-radius:999px;
+  font:600 12px/1.2 "Segoe UI",Arial,sans-serif; color:#fff; font-variant-numeric:tabular-nums;
+  background:linear-gradient(135deg,#1a2350,#0a0f2e);
+  border:1.5px solid #f5c542; border-radius:999px;
   box-shadow:0 3px 10px rgba(0,0,0,.35);
 }
-/* hilitos de los que "cuelga" el letrero */
-#nvContador::before, #nvContador::after{
-  content:""; position:absolute; top:-9px; width:2px; height:9px; background:#ffd36b;
+#nyContador.feliz{
+  font-size:17px; padding:8px 20px; letter-spacing:1px; color:#ffe9a6;
+  text-shadow:0 0 8px rgba(245,197,66,.75);
+  background:linear-gradient(135deg,#1a2350,#35206b);
+  animation:nyLatido 2.4s ease-in-out infinite;
 }
-#nvContador::before{ left:16px; }
-#nvContador::after{ right:16px; }
-#nvContador.feliz{
-  font-size:17px; padding:8px 20px; letter-spacing:1px;
-  background:linear-gradient(135deg,#c8102e,#0f6b3c);
-  animation:nvLatido 2.4s ease-in-out infinite;
-}
-@keyframes nvLatido{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.05); } }
-.nv-chispa{
+@keyframes nyLatido{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.05); } }
+.ny-chispa{
   position:absolute; color:#ffd36b; text-shadow:0 0 6px #ffb703; pointer-events:none;
-  animation:nvChispa 1s ease-out forwards;
+  animation:nyChispa 1s ease-out forwards;
 }
-@keyframes nvChispa{
+@keyframes nyChispa{
   0%  { opacity:0; transform:translate(-50%,-50%) scale(.2) rotate(0deg); }
   40% { opacity:1; transform:translate(-50%,-50%) scale(1.1) rotate(90deg); }
   100%{ opacity:0; transform:translate(-50%,-75%) scale(.4) rotate(180deg); }
 }
-@media(max-width:480px){ .nv-extra{ display:none; } }
+
+/* ===== AÑO GRANDE DORADO (debajo de las copas) ===== */
+#nyAnio{
+  position:relative; margin-top:6px; padding:4px 26px 2px;
+  font-family:Georgia,"Times New Roman",serif; font-weight:bold; line-height:1;
+  font-size:76px; letter-spacing:5px; text-indent:5px;
+  animation:nyAnioPulso 2.4s ease-in-out infinite;
+}
+/* resplandor detrás de los números */
+#nyAnio::before{
+  content:""; position:absolute; left:50%; top:50%; width:150%; height:210%;
+  transform:translate(-50%,-50%); border-radius:50%; z-index:-1; pointer-events:none;
+  background:radial-gradient(ellipse at center, rgba(255,214,100,.55) 0%, rgba(245,197,66,.22) 38%, rgba(245,197,66,0) 68%);
+  animation:nyResplandor 2.4s ease-in-out infinite;
+}
+#nyAnioTxt{
+  display:inline-block;
+  background:linear-gradient(100deg, #b8800f 0%, #f5c542 22%, #fff6c4 40%, #f5c542 58%, #c98a12 78%, #f5c542 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  animation:nyBrillo 3.2s linear infinite;
+}
+@keyframes nyBrillo{ from{ background-position:120% 0; } to{ background-position:-100% 0; } }
+@keyframes nyAnioPulso{
+  0%,100%{ filter:drop-shadow(0 0 7px rgba(245,197,66,.55)) drop-shadow(0 2px 0 rgba(120,76,0,.7)); }
+  50%    { filter:drop-shadow(0 0 20px rgba(255,214,100,.95)) drop-shadow(0 2px 0 rgba(120,76,0,.7)); }
+}
+@keyframes nyResplandor{
+  0%,100%{ opacity:.65; transform:translate(-50%,-50%) scale(.96); }
+  50%    { opacity:1;   transform:translate(-50%,-50%) scale(1.08); }
+}
+/* al chocar las copas, el año se enciende */
+#nyAnio.flash{ animation:nyAnioFlash .9s ease-out; }
+@keyframes nyAnioFlash{
+  0%  { transform:scale(1);    filter:drop-shadow(0 0 8px rgba(245,197,66,.6)); }
+  25% { transform:scale(1.22); filter:drop-shadow(0 0 34px rgba(255,236,160,1)) drop-shadow(0 0 12px rgba(255,255,255,.9)); }
+  100%{ transform:scale(1);    filter:drop-shadow(0 0 14px rgba(245,197,66,.8)); }
+}
+@media(max-width:480px){ #nyAnio{ font-size:60px; letter-spacing:4px; text-indent:4px; padding:4px 18px 2px; } }
 </style>
 
 <script>
 (function(){
-  var CLAVE = "navidadVisto";
-  var DIAS_MAX = 90; // el letrero aparece desde 90 días antes de Navidad
+  var ini = new Date();
+  var anioMeta = (ini.getMonth() === 0) ? ini.getFullYear() : ini.getFullYear() + 1;
+  var CLAVE = "anioNuevoVisto_" + anioMeta;
   var esMovil = window.innerWidth < 600;
   var puedeAnimar = (typeof Element !== "undefined") && (typeof Element.prototype.animate === "function");
+  var coloresConfeti = ["#f5c542", "#ffe08a", "#d9dde4", "#ffffff", "#f3e2b3", "#e8a598", "#f5c542", "#3da5ff", "#e63946"];
 
   function leer(){ try { return localStorage.getItem(CLAVE); } catch(e){ return null; } }
   function guardar(){ try { localStorage.setItem(CLAVE, "1"); } catch(e){} }
   function rnd(a, b){ return a + Math.random() * (b - a); }
   function pick(arr){ return arr[Math.floor(Math.random() * arr.length)]; }
 
+  /* Ráfaga de confeti + emojis desde un punto (se usa en el brindis y a medianoche) */
+  function lanzarConfeti(capa, ox, oy, total, alFinal){
+    var vh = window.innerHeight;
+    var emojis = ["✨", "🎉", "🎊", "🥂", "⭐", "🍾"];
+    var pendientes = total;
+    function fin(){ pendientes--; if (pendientes <= 0 && alFinal) alFinal(); }
+    for (var i = 0; i < total; i++){
+      (function(){
+        var el = document.createElement("div");
+        var r = Math.random();
+        if (r < 0.45){
+          el.className = "ny-conf";
+          el.style.width = rnd(6, 9).toFixed(0) + "px";
+          el.style.height = rnd(10, 15).toFixed(0) + "px";
+          el.style.borderRadius = "2px";
+          el.style.background = pick(coloresConfeti);
+        } else if (r < 0.72){
+          el.className = "ny-conf";
+          var d = rnd(6, 9).toFixed(0) + "px";
+          el.style.width = d; el.style.height = d;
+          el.style.borderRadius = "50%";
+          el.style.background = pick(coloresConfeti);
+        } else {
+          el.className = "ny-conf ny-emoji";
+          el.textContent = pick(emojis);
+          el.style.fontSize = rnd(16, 28).toFixed(0) + "px";
+        }
+        el.style.left = ox + "px";
+        el.style.top = oy + "px";
+        capa.appendChild(el);
+
+        var ang = Math.random() * Math.PI * 2;
+        var dist = rnd(100, esMovil ? 240 : 360);
+        var dx = Math.cos(ang) * dist;
+        var py = Math.sin(ang) * dist * 0.85 - 40;
+        var caida = (vh - oy) + rnd(40, 160);
+        var a = el.animate([
+          { transform: "translate(0px,0px) rotate(0deg) scale(0.4)", opacity: 1, easing: "cubic-bezier(.12,.75,.3,1)" },
+          { transform: "translate(" + dx.toFixed(0) + "px," + py.toFixed(0) + "px) rotate(" + rnd(90, 360).toFixed(0) + "deg) scale(1)", opacity: 1, offset: 0.32, easing: "cubic-bezier(.5,0,.9,.55)" },
+          { transform: "translate(" + (dx * 1.15 + rnd(-30, 30)).toFixed(0) + "px," + caida.toFixed(0) + "px) rotate(" + rnd(360, 900).toFixed(0) + "deg) scale(1)", opacity: 0.9 }
+        ], { duration: rnd(2200, 3400), fill: "forwards" });
+        a.onfinish = function(){ el.remove(); fin(); };
+      })();
+    }
+  }
+
   /* =============== AMBIENTE PERMANENTE =============== */
   var iniciado = false;
 
-  function iniciarNavidad(){
+  function iniciarAnioNuevo(){
     if (iniciado) return;
     iniciado = true;
 
-    document.getElementById("nvFondo").classList.add("activo");
+    document.getElementById("nyFondo").classList.add("activo");
 
-    /* ---------- Luces ---------- */
-    function construirLuces(){
-      var cont = document.getElementById("nvLuces");
-      cont.innerHTML = "";
-      var w = window.innerWidth;
-      var paso = w < 600 ? 30 : 38;
-      var n = Math.ceil(w / paso) + 2;
-      var arco = 6;
-      var colores = ["#ff3b3b", "#2ecc71", "#ffd23f", "#3da5ff", "#ff7ad9"];
-      var pts = [];
-      for (var i = 0; i < n; i++){
-        pts.push([i * paso, 4 + 11 * Math.sin(Math.PI * (i % arco) / arco)]);
-      }
-      var NS = "http://www.w3.org/2000/svg";
-      var svg = document.createElementNS(NS, "svg");
-      svg.setAttribute("width", w);
-      svg.setAttribute("height", 34);
-      var poly = document.createElementNS(NS, "polyline");
-      poly.setAttribute("points", pts.map(function(p){ return p[0] + "," + p[1]; }).join(" "));
-      poly.setAttribute("fill", "none");
-      poly.setAttribute("stroke", "#1d4d2f");
-      poly.setAttribute("stroke-width", "1.6");
-      poly.setAttribute("stroke-linejoin", "round");
-      svg.appendChild(poly);
-      cont.appendChild(svg);
-      for (var j = 0; j < n; j++){
-        var foco = document.createElement("div");
-        foco.className = "nv-foco";
-        foco.style.left = (pts[j][0] - 4) + "px";
-        foco.style.top = (pts[j][1] + 1) + "px";
-        foco.style.setProperty("--c", colores[j % colores.length]);
-        foco.style.animationDelay = (-(j % 5) * 0.36) + "s";
-        cont.appendChild(foco);
-      }
-    }
-    construirLuces();
-    var tResize;
-    window.addEventListener("resize", function(){
-      clearTimeout(tResize);
-      tResize = setTimeout(construirLuces, 200);
-    });
-
-    /* ---------- Estrellitas que titilan ---------- */
-    var contEstrellas = document.getElementById("nvEstrellas");
-    var nEstrellas = esMovil ? 5 : 8;
-    for (var e = 0; e < nEstrellas; e++){
-      var s = document.createElement("span");
-      s.className = "nv-estrella";
-      s.textContent = "✦";
-      s.style.left = rnd(4, 94) + "%";
-      s.style.top = rnd(9, 40) + "%";
-      s.style.fontSize = rnd(9, 15) + "px";
-      s.style.animationDuration = rnd(2.2, 4.2) + "s";
-      s.style.animationDelay = (-rnd(0, 4)) + "s";
-      contEstrellas.appendChild(s);
-    }
-
-    /* ---------- Nieve ---------- */
-    var lluvia = document.getElementById("nvLluvia");
-    var pila = document.getElementById("nvPila");
-    var MAX = esMovil ? 38 : 60;
-    var PASO = esMovil ? 260 : 190;
-    var ALTO_MAX = esMovil ? 32 : 46;
-    var enVuelo = 0;
-    var enVueloViento = 0;
-    var altoPila = 0;
-
-    function pintarPila(){
-      pila.style.height = altoPila + "px";
-      pila.style.opacity = altoPila > 2 ? 1 : 0;
-    }
-    function crecerPila(){
-      if (altoPila >= ALTO_MAX) return;
-      altoPila = Math.min(ALTO_MAX, altoPila + 0.6);
-      pintarPila();
-    }
-
-    function crearCopo(){
-      if (enVuelo >= MAX || document.hidden) return;
-      var r = Math.random(), tam, dur, sway, nivel;
-      if (r < 0.5){ nivel = 0; tam = rnd(2, 3.5); dur = rnd(9, 13); sway = rnd(14, 28); }
-      else if (r < 0.8){ nivel = 1; tam = rnd(4, 5.5); dur = rnd(7, 10); sway = rnd(24, 42); }
-      else { nivel = 2; tam = rnd(6, 8); dur = rnd(5.5, 8); sway = rnd(34, 58); }
-
+    /* ---------- Confeti suave que cae (pocos) ---------- */
+    var lluvia = document.getElementById("nyLluvia");
+    var MAX_C = esMovil ? 8 : 12;
+    var PASO_C = esMovil ? 1300 : 1000;
+    var enC = 0;
+    function crearConfeti(){
+      if (enC >= MAX_C || document.hidden) return;
       var el = document.createElement("div");
-      el.className = "nv-copo";
-      el.style.left = rnd(8, 92) + "%";
-      el.style.width = tam.toFixed(1) + "px";
-      el.style.height = tam.toFixed(1) + "px";
-      el.style.opacity = nivel === 0 ? 0.75 : (nivel === 1 ? 0.88 : 0.95);
-      if (nivel === 2) el.style.filter = "blur(0.8px)";
-      el.style.setProperty("--sway", sway.toFixed(0));
-      el.style.animationDuration = dur.toFixed(2) + "s";
+      el.className = "ny-confeti";
+      var redondo = Math.random() < 0.3;
+      if (redondo){
+        var d = rnd(5, 7).toFixed(1) + "px";
+        el.style.width = d; el.style.height = d; el.style.borderRadius = "50%";
+      } else {
+        el.style.width = rnd(5, 8).toFixed(1) + "px";
+        el.style.height = rnd(9, 14).toFixed(1) + "px";
+        el.style.borderRadius = "2px";
+      }
+      el.style.background = pick(coloresConfeti.slice(0, 6));
+      el.style.opacity = rnd(0.75, 0.95).toFixed(2);
+      el.style.left = rnd(2, 98) + "%";
+      el.style.setProperty("--sway", rnd(18, 42).toFixed(0));
+      el.style.animationDuration = rnd(7, 11).toFixed(1) + "s";
       lluvia.appendChild(el);
-      enVuelo++;
-      el.addEventListener("animationend", function(){
-        el.remove();
-        enVuelo--;
-        if (nivel > 0 && Math.random() < 0.3) crecerPila();
-      });
+      enC++;
+      el.addEventListener("animationend", function(){ el.remove(); enC--; });
     }
+    setInterval(crearConfeti, PASO_C);
 
-    function crearCopoViento(){
-      if (enVueloViento >= (esMovil ? 2 : 3) || document.hidden) return;
-      if (Math.random() > 0.6) return;
-      var dir = Math.random() < 0.5 ? 1 : -1;
+    /* ---------- Globos dorados y plateados que suben (pocos) ---------- */
+    var contGlobos = document.getElementById("nyGlobos");
+    var MAX_G = esMovil ? 2 : 3;
+    var enG = 0;
+    var paletas = [
+      ["#fff3b0", "#f5c542", "#b8860b"],  // dorado
+      ["#ffffff", "#d3d9e3", "#8c96a8"],  // plata
+      ["#fff0e0", "#f0d9b5", "#b99a6b"],  // champaña
+      ["#ffe3dc", "#e8a598", "#b5685a"]   // oro rosa
+    ];
+    function crearGlobo(){
+      if (enG >= MAX_G || document.hidden) return;
+      if (Math.random() > 0.7) return;
+      var p = pick(paletas);
       var el = document.createElement("div");
-      el.className = "nv-viento";
-      el.textContent = "❄️";
-      el.style.left = (dir === 1 ? rnd(8, 40) : rnd(60, 92)) + "%";
-      el.style.fontSize = rnd(18, 30).toFixed(0) + "px";
-      el.style.setProperty("--dx", (dir * rnd(35, 70)).toFixed(0));
-      el.style.setProperty("--sway", rnd(25, 50).toFixed(0));
-      el.style.animationDuration = rnd(10, 15).toFixed(1) + "s";
-      lluvia.appendChild(el);
-      enVueloViento++;
-      el.addEventListener("animationend", function(){
-        el.remove();
-        enVueloViento--;
-        if (Math.random() < 0.4) crecerPila();
-      });
+      el.className = "ny-globo";
+      el.style.left = rnd(4, 90) + "%";
+      el.style.setProperty("--w", rnd(28, 42).toFixed(0) + "px");
+      el.style.setProperty("--g0", p[0]);
+      el.style.setProperty("--g1", p[1]);
+      el.style.setProperty("--g2", p[2]);
+      el.style.setProperty("--sway", rnd(22, 46).toFixed(0));
+      el.style.animationDuration = rnd(15, 22).toFixed(1) + "s";
+      contGlobos.appendChild(el);
+      enG++;
+      el.addEventListener("animationend", function(){ el.remove(); enG--; });
     }
+    setInterval(crearGlobo, 4500);
+    setTimeout(crearGlobo, 1200);
 
-    /* Ráfagas de viento: empujan toda la nevada hacia un lado y regresa */
-    var rafagaActiva = false;
-    function rafaga(dir){
-      if (rafagaActiva || !puedeAnimar) return;
-      rafagaActiva = true;
-      var d = dir * 9;
-      var a = lluvia.animate([
-        { transform: "translateX(0vw)" },
-        { transform: "translateX(" + d + "vw)", offset: 0.4 },
-        { transform: "translateX(0vw)" }
-      ], { duration: 5200, easing: "ease-in-out" });
-      a.onfinish = function(){ rafagaActiva = false; };
-    }
-    function programarRafaga(){
-      setTimeout(function(){
-        rafaga(Math.random() < 0.5 ? 1 : -1);
-        programarRafaga();
-      }, rnd(14000, 26000));
-    }
-    programarRafaga();
-
-    /* Al hacer scroll: viento fuerte y se sacude la nieve acumulada */
-    var ultimaSacudida = 0;
-    window.addEventListener("scroll", function(){
-      var ahora = Date.now();
-      if (ahora - ultimaSacudida < 1400) return;
-      ultimaSacudida = ahora;
-      rafaga(Math.random() < 0.5 ? 1 : -1);
-      if (altoPila > 3){
-        altoPila = altoPila * 0.25;
-        pintarPila();
-      }
-    }, { passive: true });
-
-    setInterval(crearCopo, PASO);
-    setInterval(crearCopoViento, 3200);
-
-    /* ---------- Estrella fugaz (ocasional) ---------- */
-    function estrellaFugaz(){
-      if (!puedeAnimar || document.hidden) return;
-      var el = document.createElement("div");
-      el.className = "nv-fugaz";
-      el.style.left = (rnd(10, 55) * window.innerWidth / 100) + "px";
-      el.style.top = (rnd(8, 25) * window.innerHeight / 100) + "px";
-      contEstrellas.appendChild(el);
-      var a = el.animate([
-        { transform: "rotate(30deg) translateX(0px)", opacity: 0 },
-        { transform: "rotate(30deg) translateX(60px)", opacity: 1, offset: 0.15 },
-        { transform: "rotate(30deg) translateX(300px)", opacity: 0 }
-      ], { duration: 1100, easing: "ease-in" });
-      a.onfinish = function(){ el.remove(); };
-    }
-    setInterval(function(){ if (Math.random() < 0.3) estrellaFugaz(); }, 15000);
-
-    /* ---------- Trineo de Santa (muy de vez en cuando, uno a la vez) ---------- */
-    var trineoActivo = false;
-    function lanzarTrineo(){
-      if (trineoActivo || !puedeAnimar || document.hidden) return;
-      trineoActivo = true;
-      var el = document.createElement("div");
-      el.className = "nv-trineo";
-      el.innerHTML = '<span>🦌</span><span>🦌</span><span class="nv-sleigh">🛷<i>🎅</i></span><span class="nv-brillo">✨</span>';
-      el.style.top = rnd(10, 22).toFixed(0) + "vh";
-      document.getElementById("nvFondo").appendChild(el);
-      var W = window.innerWidth;
-      var a = el.animate([
-        { transform: "translate(" + (W + 20) + "px, 0px)" },
-        { transform: "translate(" + (W * 0.55) + "px, -14px)", offset: 0.4 },
-        { transform: "translate(" + (W * 0.2) + "px, 8px)", offset: 0.75 },
-        { transform: "translate(-320px, -10px)" }
-      ], { duration: esMovil ? 11000 : 15000, easing: "linear" });
-      a.onfinish = function(){ el.remove(); trineoActivo = false; };
-    }
-    setInterval(function(){ if (Math.random() < 0.09) lanzarTrineo(); }, 10000);
-
-    /* ---------- Cuenta regresiva / FELIZ NAVIDAD ---------- */
-    var contador = document.getElementById("nvContador");
-    var txt = document.getElementById("nvContadorTxt");
+    /* ---------- Cuenta regresiva / FELIZ AÑO ---------- */
+    var contador = document.getElementById("nyContador");
+    var txt = document.getElementById("nyContadorTxt");
     var chispasTimer = null;
+    var ultimoTexto = "";
+    var enCuenta = false;   // la página estuvo abierta durante la cuenta final
+    var yaFeliz = false;
 
     function iniciarChispas(){
       if (chispasTimer) return;
@@ -1116,7 +1041,7 @@ footer {
         if (document.hidden) return;
         var w = contador.offsetWidth, h = contador.offsetHeight;
         var ch = document.createElement("span");
-        ch.className = "nv-chispa";
+        ch.className = "ny-chispa";
         ch.textContent = Math.random() < 0.5 ? "✦" : "✨";
         var ang = Math.random() * Math.PI * 2;
         ch.style.left = (w / 2 + Math.cos(ang) * (w / 2 + rnd(0, 12))) + "px";
@@ -1129,126 +1054,171 @@ footer {
     function detenerChispas(){
       if (chispasTimer){ clearInterval(chispasTimer); chispasTimer = null; }
     }
+    function poner(html){
+      if (html !== ultimoTexto){ txt.innerHTML = html; ultimoTexto = html; }
+    }
+    function dos(n){ return (n < 10 ? "0" : "") + n; }
 
-    function actualizarContador(){
-      var hoy = new Date();
-      var hoy0 = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
-      var navidad = new Date(hoy.getFullYear(), 11, 25);
-      var dias = Math.round((navidad - hoy0) / 86400000);
+    function actualizar(){
+      var ahora = new Date();
+      var mes = ahora.getMonth(), dia = ahora.getDate(), anio = ahora.getFullYear();
 
-      if (dias < 0 || dias > DIAS_MAX){
+      // 1 de enero: ¡FELIZ AÑO!
+      if (mes === 0 && dia === 1){
+        contador.style.display = "block";
+        contador.classList.add("feliz");
+        poner("🥂 ¡FELIZ " + anio + "! 🥂");
+        iniciarChispas();
+        if (!yaFeliz){
+          yaFeliz = true;
+          // Si la persona tenía la página abierta a medianoche, estalla el confeti
+          if (enCuenta && puedeAnimar){
+            lanzarConfeti(document.getElementById("nyBurst"), window.innerWidth / 2, window.innerHeight * 0.3, esMovil ? 50 : 80);
+          }
+        }
+        return;
+      }
+      // Fuera de diciembre (y del 1 de enero) no se muestra
+      if (mes !== 11){
         contador.style.display = "none";
         detenerChispas();
         return;
       }
+
       contador.style.display = "block";
-      if (dias === 0){
-        contador.classList.add("feliz");
-        txt.textContent = "🎄 ¡FELIZ NAVIDAD! 🎄";
-        iniciarChispas();
+      contador.classList.remove("feliz");
+      detenerChispas();
+      yaFeliz = false;
+
+      var meta = new Date(anio + 1, 0, 1, 0, 0, 0);
+      var hoy0 = new Date(anio, mes, dia);
+      var dias = Math.round((meta - hoy0) / 86400000);
+
+      if (dias >= 2){
+        poner("🥂 Faltan " + dias + ' días<span class="ny-extra"> para el ' + (anio + 1) + "</span>");
       } else {
-        contador.classList.remove("feliz");
-        detenerChispas();
-        if (dias === 1) txt.textContent = "🎄 ¡Mañana es Navidad!";
-        else txt.innerHTML = "🎄 Faltan " + dias + ' días<span class="nv-extra"> para Navidad</span>';
+        // 31 de diciembre: cuenta regresiva en vivo hasta la medianoche
+        enCuenta = true;
+        var seg = Math.max(0, Math.floor((meta - ahora) / 1000));
+        var h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
+        poner("🥂 Faltan " + dos(h) + ":" + dos(m) + ":" + dos(s) + '<span class="ny-extra"> para el ' + (anio + 1) + "</span>");
       }
     }
-    actualizarContador();
-    setInterval(actualizarContador, 3600000);
+    actualizar();
+    setInterval(actualizar, 1000);
   }
 
-  /* =============== PIÑATA (solo la primera vez) =============== */
-  var overlay = document.getElementById("nvOverlay");
-  var contenido = document.getElementById("nvContenido");
-  var pinata = document.getElementById("nvPinata");
+  /* =============== BRINDIS (solo la primera vez) =============== */
+  var overlay = document.getElementById("nyOverlay");
+  var contenido = document.getElementById("nyContenido");
+  var copas = document.getElementById("nyCopas");
+  var titulo = document.getElementById("nyTitulo");
   var terminado = false;
+
+  /* ---------- Año grande dorado: número y chispitas ---------- */
+  var anioBox = document.getElementById("nyAnio");
+  document.getElementById("nyAnioTxt").textContent = anioMeta;
+
+  function chispaAnio(){
+    var w = anioBox.offsetWidth, h = anioBox.offsetHeight;
+    if (!w) return;
+    var ch = document.createElement("span");
+    ch.className = "ny-chispa";
+    ch.textContent = Math.random() < 0.55 ? "✦" : "✨";
+    ch.style.left = rnd(-4, w + 4).toFixed(0) + "px";
+    ch.style.top = rnd(-6, h + 6).toFixed(0) + "px";
+    ch.style.fontSize = rnd(11, 22).toFixed(0) + "px";
+    anioBox.appendChild(ch);
+    ch.addEventListener("animationend", function(){ ch.remove(); });
+  }
+  var chispasAnio = setInterval(function(){ if (!document.hidden) chispaAnio(); }, 120);
 
   function terminarFiesta(){
     if (terminado) return;
     terminado = true;
+    clearInterval(chispasAnio);
     overlay.classList.add("oculto");
-    document.getElementById("nvLluviaFiesta").innerHTML = "";
+    document.getElementById("nyFiesta").innerHTML = "";
     guardar();
-    iniciarNavidad();
+    iniciarAnioNuevo();
   }
 
-  function lanzarFiesta(ox, oy){
-    var capa = document.getElementById("nvLluviaFiesta");
-    var vh = window.innerHeight;
-    var emojis = ["🍬", "🍭", "🍊", "🥜", "⭐", "🎉", "🎊", "🔔", "🎁", "🎄"];
-    var colores = ["#e63946", "#1fa45a", "#ffc414", "#2b7de9", "#ff8a00", "#e0409b", "#ffffff"];
-    var total = esMovil ? 55 : 80;
-    var pendientes = total + 1;
-    function fin(){ pendientes--; if (pendientes <= 0) terminarFiesta(); }
+  function brindis(){
+    var capa = document.getElementById("nyFiesta");
+    var p = document.getElementById("nyPunto").getBoundingClientRect();
+    var ox = p.left, oy = p.top;
 
+    // Destello en el punto del choque
     var d = document.createElement("div");
-    d.className = "nv-destello";
+    d.className = "ny-destello";
     d.style.left = ox + "px";
     d.style.top = oy + "px";
     capa.appendChild(d);
     var ad = d.animate([
       { transform: "scale(0.2)", opacity: 1 },
-      { transform: "scale(3.2)", opacity: 0 }
+      { transform: "scale(3)", opacity: 0 }
     ], { duration: 520, easing: "ease-out" });
-    ad.onfinish = function(){ d.remove(); fin(); };
+    ad.onfinish = function(){ d.remove(); };
 
-    for (var i = 0; i < total; i++){
-      (function(){
-        var el = document.createElement("div");
-        if (Math.random() < 0.5){
-          el.className = "nv-conf nv-papel";
-          el.style.background = pick(colores);
-        } else {
-          el.className = "nv-conf nv-emoji";
-          el.textContent = pick(emojis);
-          el.style.fontSize = rnd(18, 30).toFixed(0) + "px";
-        }
-        el.style.left = ox + "px";
-        el.style.top = oy + "px";
-        capa.appendChild(el);
-
-        var ang = Math.random() * Math.PI * 2;
-        var dist = rnd(110, esMovil ? 250 : 380);
-        var dx = Math.cos(ang) * dist;
-        var py = Math.sin(ang) * dist * 0.8;
-        var caida = (vh - oy) + rnd(40, 160);
-        var a = el.animate([
-          { transform: "translate(0px,0px) rotate(0deg) scale(0.4)", opacity: 1, easing: "cubic-bezier(.12,.75,.3,1)" },
-          { transform: "translate(" + dx.toFixed(0) + "px," + py.toFixed(0) + "px) rotate(" + rnd(90, 360).toFixed(0) + "deg) scale(1)", opacity: 1, offset: 0.32, easing: "cubic-bezier(.5,0,.9,.55)" },
-          { transform: "translate(" + (dx * 1.2 + rnd(-30, 30)).toFixed(0) + "px," + caida.toFixed(0) + "px) rotate(" + rnd(360, 900).toFixed(0) + "deg) scale(1)", opacity: 0.9 }
-        ], { duration: rnd(2200, 3600), fill: "forwards" });
-        a.onfinish = function(){ el.remove(); fin(); };
-      })();
+    // Chispas en rayitos que salen del choque
+    var rayos = esMovil ? 12 : 16;
+    for (var i = 0; i < rayos; i++){
+      (function(i){
+        var r = document.createElement("div");
+        r.className = "ny-chispa-rayo";
+        r.style.left = ox + "px";
+        r.style.top = oy + "px";
+        capa.appendChild(r);
+        var ang = (360 / rayos) * i + rnd(-10, 10);
+        var lejos = rnd(55, 105);
+        var ar = r.animate([
+          { transform: "rotate(" + ang + "deg) translateY(-8px) scaleY(.6)", opacity: 1 },
+          { transform: "rotate(" + ang + "deg) translateY(-" + lejos.toFixed(0) + "px) scaleY(1.2)", opacity: 0 }
+        ], { duration: rnd(420, 650), easing: "cubic-bezier(.1,.7,.3,1)", fill: "forwards" });
+        ar.onfinish = function(){ r.remove(); };
+      })(i);
     }
+
+    // Confeti y emojis, y cuando todo termina de caer se cierra el brindis
+    lanzarConfeti(capa, ox, oy, esMovil ? 55 : 80, terminarFiesta);
     // Seguro por si el navegador pausa las animaciones (pestaña en segundo plano)
     setTimeout(terminarFiesta, 5500);
   }
 
-  function romperPinata(){
+  function chocar(){
     if (overlay.classList.contains("festejando")) return;
-    var r = pinata.getBoundingClientRect();
-    var ox = r.left + r.width / 2;
-    var oy = r.top + r.height * 0.55;
     // Desde este instante la página ya se puede usar: se quita lo oscuro y el bloqueo
     overlay.classList.add("festejando");
-    contenido.classList.add("rompe");
-    if (puedeAnimar) lanzarFiesta(ox, oy);
-    else terminarFiesta();
+    contenido.classList.add("brindo");
+    copas.classList.add("choca");
+    if (!puedeAnimar){ terminarFiesta(); return; }
+    setTimeout(function(){
+      titulo.textContent = "¡SALUD! 🥂";
+      titulo.classList.add("pop");
+      // el año se enciende con una lluvia extra de chispitas doradas
+      anioBox.classList.add("flash");
+      for (var k = 0; k < 16; k++) setTimeout(chispaAnio, k * 40);
+      brindis();
+    }, 340);
+    setTimeout(function(){ contenido.classList.add("sale"); }, 1900);
   }
-  pinata.addEventListener("click", romperPinata);
+  copas.addEventListener("click", chocar);
 
   /* =============== ARRANQUE =============== */
   if (leer()){
-    // Ya vio la piñata antes: no sale, y el ambiente navideño arranca directo
+    // Ya brindó antes: no sale, y el ambiente de Año Nuevo arranca directo
+    clearInterval(chispasAnio);
     overlay.classList.add("oculto");
-    iniciarNavidad();
+    iniciarAnioNuevo();
   }
 })();
 </script>
-<!-- ══════════════ FIN ANUNCIO NAVIDAD ══════════════ -->
+<!-- ══════════════ FIN ANUNCIO AÑO NUEVO ══════════════ -->
 
 </body>
 </html>
+
+
 
 <!-- AVISO COMERCIAL DESTELLANTE -->
 <style>
